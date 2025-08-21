@@ -121,7 +121,6 @@
     (ok true)
   )
 )
-
 ;; Add bridge connection between chains
 (define-public (add-bridge-connection
   (from-chain uint)
