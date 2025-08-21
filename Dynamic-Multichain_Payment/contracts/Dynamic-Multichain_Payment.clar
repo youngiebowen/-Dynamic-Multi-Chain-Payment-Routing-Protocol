@@ -151,7 +151,6 @@
     (ok true)
   )
 )
-
 ;; Calculate optimal route for payment
 (define-public (calculate-optimal-route
   (amount uint)
