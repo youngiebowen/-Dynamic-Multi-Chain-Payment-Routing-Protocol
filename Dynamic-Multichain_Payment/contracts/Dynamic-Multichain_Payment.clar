@@ -87,7 +87,6 @@
     rewards-rate: uint
   }
 )
-
 ;; Route Optimization Engine
 (define-map route-analytics
   { from-chain: uint, to-chain: uint }
