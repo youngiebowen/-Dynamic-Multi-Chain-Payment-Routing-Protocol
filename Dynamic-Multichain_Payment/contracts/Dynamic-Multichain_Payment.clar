@@ -294,7 +294,6 @@
     )
   )
 )
-
 ;; Complete route execution
 (define-public (complete-route-execution (route-id uint))
   (let
