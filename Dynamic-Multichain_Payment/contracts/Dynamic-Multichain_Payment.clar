@@ -100,7 +100,6 @@
 )
 
 ;; Public Functions
-
 ;; Initialize supported blockchain
 (define-public (add-supported-chain 
   (network-id uint) 
