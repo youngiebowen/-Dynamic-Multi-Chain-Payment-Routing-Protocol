@@ -383,7 +383,6 @@
     )
   )
 )
-
 ;; Update route analytics
 (define-private (update-route-analytics 
   (from-chain uint) 
