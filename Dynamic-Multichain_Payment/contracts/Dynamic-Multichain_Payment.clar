@@ -268,7 +268,6 @@
     )
   )
 )
-
 ;; Update bridge liquidity and metrics
 (define-public (update-bridge-metrics
   (from-chain uint)
