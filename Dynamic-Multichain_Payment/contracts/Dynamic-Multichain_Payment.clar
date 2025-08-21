@@ -76,7 +76,6 @@
     last-update: uint
   }
 )
-
 ;; Liquidity Pool Management
 (define-map liquidity-pools
   { network-id: uint, token: (string-ascii 12) }
