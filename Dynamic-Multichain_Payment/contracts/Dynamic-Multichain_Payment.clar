@@ -352,7 +352,6 @@
   ;; Simplified fee calculation - production would consider all fee components
   (fold calculate-hop-fee path u0)
 )
-
 ;; Calculate individual hop fee
 (define-private (calculate-hop-fee (network-id uint) (total-fee uint))
   (match (map-get? supported-chains { network-id: network-id })
